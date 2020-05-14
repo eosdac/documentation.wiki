@@ -1,3 +1,5 @@
+# eosDAC documentation
+
 The goal of this documentation repository is to centralize and make public for any user to find info of eosDAC, and how to interact with it. 
 
 ## List of documents
