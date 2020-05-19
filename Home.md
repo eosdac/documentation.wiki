@@ -10,6 +10,6 @@ The goal of this documentation repository is to centralize and make public for a
 
 For more details you can see
 
-- [development](../development)
-- [finance](../finance)
+- [development](development)
+- [finance](finance)
 
