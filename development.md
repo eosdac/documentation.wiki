@@ -8,3 +8,4 @@ Here we're documenting the progress of the tools created by eosDAC, like eosdac 
 - [Kanban project management](https://github.com/orgs/eosdac/projects/1)
 - project management
   - [status report April 2020](https://github.com/eosdac/documentation/blob/master/project-management/dacfactory-01.pdf)
+  p [status report May 20200](https://github.com/eosdac/documentation/blob/master/project-management/eosdac-project-management-202005.pdf)
