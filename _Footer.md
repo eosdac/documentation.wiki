@@ -1,1 +1,2 @@
-[eosdac](https://eosdac.io/)
+[eosdac](https://eosdac.io/)<br />
+If you have any ideas how to improve the DAC, please fill in the [worker proposal form](https://docs.google.com/forms/d/e/1FAIpQLSculmbT-JGo9eX7BtQfTGoLUFnQyeThOR-wPBx7DZiIeKtmpw/viewform).
