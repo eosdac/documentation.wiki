@@ -27,3 +27,5 @@ Calls recordings can be found here:
 |		|	[2020-07-29](https://drive.google.com/file/d/1SOvSPpIBlSEQK25Uf7k0Yr90M7xWf4I5) |
 |		|	[2020-08-12](https://drive.google.com/file/d/1Pw81CMVKOjfhnilWBqY9orFEcC7oTjSN) |
 |		|	[2020-08-26](https://drive.google.com/file/d/1Bd_ND6O5WeCTLQ6Mtp5sKuxdyU7WqmfY) |
+|		|	[2020-09-09](https://drive.google.com/file/d/17R1FsuKmDcycRI8OWHmIBpFHwvjsZ3P9) |
+
