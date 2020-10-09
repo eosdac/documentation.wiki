@@ -28,4 +28,6 @@ Calls recordings can be found here:
 |		|	[2020-08-12](https://drive.google.com/file/d/1Pw81CMVKOjfhnilWBqY9orFEcC7oTjSN) |
 |		|	[2020-08-26](https://drive.google.com/file/d/1Bd_ND6O5WeCTLQ6Mtp5sKuxdyU7WqmfY) |
 |		|	[2020-09-09](https://drive.google.com/file/d/17R1FsuKmDcycRI8OWHmIBpFHwvjsZ3P9) |
+|		|	[2020-09-25](https://drive.google.com/file/d/1dPTS-GnQItG-d4gaJGIbW24on4oiCcgi) |
+|		|	2020-10-07 (cancelled) |
 
